@@ -11,5 +11,5 @@ The students are given tasks in a sequential, problem-solving manner to aid them
     (Hint: Use the MNL model to assist in the design)
 
 ## Task 1: 
-Recommended model:
-
+Recommended model:      
+ _U<sub>EV</sub>_ = -2.1- 0.701 * _price<sub>EV</sub>_ + 0.668 * _range<sub>EV</sub>_    
