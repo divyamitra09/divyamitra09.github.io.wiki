@@ -10,4 +10,6 @@ The students are given tasks in a sequential, problem-solving manner to aid them
 5.	Design an incentive policy to achieve this goal   
     (Hint: Use the MNL model to assist in the design)
 
+## Task 1: 
+Recommended model:
 
