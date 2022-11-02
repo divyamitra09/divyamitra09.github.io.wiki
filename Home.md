@@ -8,7 +8,7 @@ This module will introduce transportation electrification to students.
 ## B. Exercises
 ***
 
-## C. Assessments
+## C. [Assessments](https://github.com/divyamitra09/divyamitra09.github.io/wiki/Assessments)
 ***
 
 ## D. Technical Report
