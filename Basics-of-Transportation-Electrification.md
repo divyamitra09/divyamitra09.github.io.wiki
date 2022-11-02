@@ -1,4 +1,4 @@
-### 1.1. Objectives
+### 1.1. [Objectives](https://github.com/divyamitra09/divyamitra09.github.io/wiki/Objectives)
 ### 1.2. Outcomes
 ### 1.3. Lesson Materials
 ### 1.4. Exercises
