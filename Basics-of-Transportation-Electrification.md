@@ -14,6 +14,12 @@
 * Identify the body that regulates the Florida electricity market
 * Recall the rate at which the charge rate (miles/hr) varies with power level (kW)
 ### 1.2. Outcomes
+
+Module   learning outcomes | Competencies | Tools Used | Learning   outcomes achieved? | Notes
+-- | -- | -- | -- | --
+Students are   able to… <br><br>_Learning outcome is tied to the learning   objective._ | ☐Knowledge<br>☐Skills<br>☐Values | E.g. quiz,   exam, activity, paper, class discussion, presentation, etc. used before, at   the beginning, during, and/or after class.      <br><br> Example resources:   <br>1. https://www.usf.edu/atle/documents/handout-interactive-techniques.pdf         <br>2. https://learninginnovation.duke.edu/resources/art-and-science-of-teaching/active-learning-techniques-classroom/ <br>3. https://cft.vanderbilt.edu/guides-sub-pages/cats/ <br>4. https://instruction.gwu.edu/ideas-assessments      <br><br>Activities from the applied learning   workbook will be used where applicable. | ☐Yes<br>☐No<br>If no,   identify what additional steps need to be taken to achieve the learning   outcome and improve student learning. | In what areas   do students have difficulty? In what areas are students excelling?   Other   observations.     <br><br>_Should be completed at the end of each   module. The module evaluation may be used to fill in this column._
+
+
 ### 1.3. Lesson Materials
 ### 1.4. Exercises
 ### 1.5. Reading Materials
