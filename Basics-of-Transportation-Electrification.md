@@ -17,5 +17,11 @@
 ### 1.3. Lesson Materials
 ### 1.4. Exercises
 ### 1.5. Reading Materials
+_Required reading_  
+Florida Department of Transportation EV Infrastructure Master Plan  
+ (https://www.fdot.gov/planning/policy/ev/default): pp. 3-8, 10, 15-18, 25-26, 35  
+_Optional reading_  
+Florida Department of Transportation EV Infrastructure Master Plan: Rest of the report
+
 ### 1.6. Other Resources (e.g. websites, files)
 ### 1.7. Comments & Recommendations
