@@ -4,7 +4,7 @@ This assignment involves students calculating the required emissions reduction t
 The students are given tasks in a sequential, problem-solving manner to aid them in designing an incentive policy. Students are expected to complete the following tasks:
 1.	Using the multinomial logit model specification, determine the current vehicle mix
 2.	Calculate the total emissions from new car sales under the current vehicle mix
-3.	Determine the total emissions goal needed to reduce CO<sub>2 emissions by 10%
+3.	Determine the total emissions goal needed to reduce CO<sub>2</sub> emissions by 10%
 4.	Determine the market share of new electric vehicles needed to achieve this emission goal
 5.	Design an incentive policy to achieve this goal 
 	Hint: Use the MNL model to assist in the design
