@@ -34,17 +34,17 @@ The emission rate for electric vehicles will vary depending on the expected elec
 * 	Access state-specific data from https://www.eia.gov/environment/emissions/state/. Find the state’s Electricity Profile and use the entry for Emissions – Carbon Dioxide. This will be the emission rate estimate for electric vehicles.  
 Calculate the total emissions per vehicle by vehicle type in a manner similar to the following:
 
-
-  | Gasoline |   | Electric
+**Annual Emissions by Fuel Type:**
+  Gasoline |   | Electric |   |  
 -- | -- | -- | --
 Average VMT (mi) | 12,000 | Average VMT (mi) | 12,000
 Average fuel Economy (mi/gal) | 25 | Fuel Economy (mi/gal-equiv) | 100
-Emissions rate (g CO2/gal) | 8,887 | Fuel Economy (kWh)) | 2.994012
-Annual Fuel Consumption (gal) | 480 | CA Emissions Rate (lbs CO2/MWh) | 495
-Annual Emissions (g CO2) | 4,265,760 | CA Emissions Rate (lbs CO2/kWh) | 0.495
-  |   | CA Emissions Rate (g CO2/MWh) | 224.532
-  |   | Annual Energy Comsumption (kWh/year) | 4008
-  |   | Anuual Emissions (g CO2) | 899924.3
+Emissions rate (g CO<sub>2</sub>/gal) | 8,887 | Fuel Economy (kWh)) | 2.994012
+Annual Fuel Consumption (gal) | 480 | CA Emissions Rate (lbs CO<sub>2</sub>/MWh) | 495
+Annual Emissions (g CO<sub>2</sub>) | 4,265,760 | CA Emissions Rate (lbs CO<sub>2</sub>/kWh) | 0.495
+  |   | CA Emissions Rate (g CO<sub>2</sub>/MWh) | 224.532
+  |   | Annual Energy Consumption (kWh/year) | 4008
+  |   | Annual Emissions (g CO<sub>2</sub>) | 899924.3
 
 
 
