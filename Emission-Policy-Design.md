@@ -24,8 +24,13 @@ Electric   Vehicle | 6 | -- | 1.1
 
 
 
-<!--EndFragment-->
-</body>
+## Task 2:
+For each vehicle type, students must calculate the expected annual emissions. The following are suggested assumptions:  
+* 	Annual mileage: 12000 miles  
+* 	Average fuel economy: 25 mpg (gasoline), 100 mpge (electric)  
+* 	Emission rate: 8,887 CO<sub>2</sub>/gal (gasoline)  
 
-</html>
+The emission rate for electric vehicles will vary depending on the expected electricity emissions mix. Information on the emissions by state and segment can be found via the EIA website:  
+* 	Access state-specific data from https://www.eia.gov/environment/emissions/state/. Find the state’s Electricity Profile and use the entry for Emissions – Carbon Dioxide. This will be the emission rate estimate for electric vehicles.  
+Calculate the total emissions per vehicle by vehicle type in a manner similar to the following:
 
