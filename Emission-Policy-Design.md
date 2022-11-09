@@ -12,4 +12,20 @@ The students are given tasks in a sequential, problem-solving manner to aid them
 Recommended model:
 
 U<sub>EV</sub>  = - 2.10 - 0.701 * _Price<sub>EV</sub>_ + 0.668 * _Range<sub>EV</sub>_   
-U<sub>Gas</sub> = - 2.29 - 0.701 * _Price<sub>Gas</sub>_ + 0.054 * _MPG<sub>Gas</sub>_
+U<sub>Gas</sub> = - 2.29 - 0.701 * _Price<sub>Gas</sub>_ + 0.054 * _MPG<sub>Gas</sub>_  
+
+Assumed a single vehicle per powertrain type fleet:
+
+
+Vehicle | Vehicle Price ($10000) | Fuel Economy (mpg) | Vehicle Range (100mi)
+-- | -- | -- | --
+Gasoline   Vehicle | 4 | 25 | 0
+Electric   Vehicle | 6 | -- | 1.1
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
