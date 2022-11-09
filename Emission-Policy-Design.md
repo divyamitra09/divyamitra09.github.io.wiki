@@ -34,3 +34,4 @@ The emission rate for electric vehicles will vary depending on the expected elec
 * 	Access state-specific data from https://www.eia.gov/environment/emissions/state/. Find the state’s Electricity Profile and use the entry for Emissions – Carbon Dioxide. This will be the emission rate estimate for electric vehicles.  
 Calculate the total emissions per vehicle by vehicle type in a manner similar to the following:
 
+![image](https://user-images.githubusercontent.com/115498634/200948847-eeafc8b5-8387-4fa8-a482-003267a1dabc.png)
