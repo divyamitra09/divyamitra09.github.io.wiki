@@ -12,7 +12,7 @@ Students visit a charger locator website and answer the following questions:
 	    How many charging stations are located within a 10-minute drive of your home?      
 	How many total plugs are located across these stations?  
 *   ### **Nearest Charger to You**  
-1.	Instructions: Answer the following questions in reference to the closest charger to your home as given by [ChargeHub]  
+1.	Instructions: Answer the following questions in reference to the closest charger to your home as given by [_ChargeHub_]  
 2.	Questions  
    	What level of chargers are located at this station?  
        •	Level 1, Level 2, Level 3 – Direct Current Fast Charger  
