@@ -1,5 +1,4 @@
-## 1. Emission Policy Design
-This assignment involves students calculating the required emissions reduction to achieve a stated goal, performing forecasting tasks to determine the vehicle mix needed to achieve that goal, and designing an evidence-based incentive program.  
+## 1. Emission Policy Design  
 [Assignment-Emission Policy Design.docx](https://github.com/divyamitra09/divyamitra09.github.io/files/9946540/Assignment-Emission.Policy.Design.docx)
 
 
