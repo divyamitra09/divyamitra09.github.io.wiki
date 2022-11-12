@@ -54,39 +54,7 @@ To determine the total emissions goal, start with a target number of vehicles (N
 
 Then determine the mix of vehicles, (_p<sub>EV</sub>_ = 1 - _p<sub>Gas</sub>_), needed to achieve this:  _e<sub>target</sub>_ = _N_ (_p<sub>EV</sub>_ * _e<sub>EV</sub>_ + (1 - _p<sub>EV</sub>_) * _e<sub>Gas</sub>_)
 
-## Data Collection Task
-Students visit a charger locator website and answer the following questions:
-* 	### **Nearby Stations**
-1.	Instructions: Locate all the charging stations within a 10-minute drive from your home  
-2.	Questions        
-	    How many charging stations are located within a 10-minute drive of your home?      
-	How many total plugs are located across these stations?  
-*   ### **Nearest Charger to You**  
-1.	Instructions: Answer the following questions in reference to the closest charger to your home as given by [ChargeHub]  
-2.	Questions  
-   	What level of chargers are located at this station?  
-       •	Level 1, Level 2, Level 3 – Direct Current Fast Charger  
-   	What is the usage cost (give quantity/rate and units)?  
-   	How many total plugs are located at this station?  
 
-Students can answer the questionnaire via a written handout or via an electronic form (recommended).
-
-## Data Analysis Task
-The instructor can share the results of the search with the class. The following measures are possible to be calculated:
-* 	Average number of charging stations within 10 minutes
-* 	Average number of charging plugs within 10 minutes
-* 	Average number of plugs per charging station
-* 	Proportion of charger types/levels
-* 	Proportion of free chargers
-* 	Proportion of timed fee chargers
-* 	Proportion of usage rate fee chargers
-* 	Proportion of fixed price chargers  
-
-The instructor can break the class into groups to gather and calculate these stats within each group (useful when a handout is used for data collection). Alternatively, this can be done with the entire class and used as a point of discussion.
-
-Appendix  
-![image](https://user-images.githubusercontent.com/115498634/201452156-ad4f6bd7-83dc-4393-9155-d9b6301840d8.png)  
-Figure 1. Example of Charging Locator Interface
 
 
 
