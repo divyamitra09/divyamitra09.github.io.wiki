@@ -21,7 +21,17 @@ Students are   able to… <br><br>_Learning outcome is tied to the learning   ob
 
 
 ### 1.3. Lesson Materials
+* PowerPoint slides
+* Videos:  
+o	Hawaiian Electric – Electrification of Transportation: Fueling the Fleet of Tomorrow: https://youtu.be/LoeYpfOgYLg  
+o	Siemens – Transportation Electrification Solutions: https://youtu.be/CxyXfUutYmw  
+o	Alliant Energy – How do electric cars work? | Electric vs Gas cars: https://youtu.be/uyNaWBl4OXg  
+o	Driving Electric – How to charge an electric car: https://youtu.be/UMYtOinyg6A  
+
 ### 1.4. Exercises
+* Think, Pair, Share: Comparing Different Vehicles using FuelEconomy.gov  
+* Locating Local Charging Stations  
+
 ### 1.5. Reading Materials
 _Required reading_  
 [Florida Department of Transportation EV Infrastructure Master Plan](https://www.fdot.gov/planning/policy/ev/default): pp. 3-8, 10, 15-18, 25-26, 35    
